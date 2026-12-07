@@ -143,7 +143,6 @@ ph_restaraunt
 fabela_prop2
 ka_japan21
 ka_risingsun
-sok_cityroof
 
 ;--== Retired for now==--
 ; helipcotero_battle
