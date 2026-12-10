@@ -49,16 +49,9 @@ also comment
     cso_emotion_v23.amxx
 
 ### Maps
-Edit [mapcycle.txt](https://github.com/Arxero/awesome-cars-plus-fun-maps/blob/master/cstrike/mapcycle.txt) Just uncomment xmas maps in the bottom.
+In [mapcycle.txt](https://github.com/Arxero/awesome-cars-plus-fun-maps/blob/master/cstrike/mapcycle.txt), comment out all maps except `awesome_cars2`, which must remain enabled as the startup map. Then uncomment all maps in the Christmas section.
 
-    cs_whiteXmas
-    de_christmas
-    xmas_crazytank
-    xmas_lodge
-    xmas_nipperhouse
-    x-mas_tree
-
-Make [maps.ini](https://github.com/Arxero/awesome-cars-plus-fun-maps/blob/master/cstrike/addons/amxmodx/configs/maps.ini) an identical copy of `mapcycle.txt`.
+Make [maps.ini](https://github.com/Arxero/awesome-cars-plus-fun-maps/blob/master/cstrike/addons/amxmodx/configs/maps.ini) an identical copy of `mapcycle.txt`, including the comments and enabled maps.
 
 ### Sounds
 Edit [roundsound.ini](https://github.com/Arxero/awesome-cars-plus-fun-maps/blob/master/cstrike/addons/amxmodx/configs/roundsound.ini) just uncomment xmas sounds and comment the normal ones.
